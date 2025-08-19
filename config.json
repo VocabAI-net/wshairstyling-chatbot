@@ -1,0 +1,102 @@
+﻿{
+
+
+
+  "GENAI_API_KEY": "YOUR_API_KEY_HERE",
+
+
+
+
+
+
+
+  "business": {
+    "name": "WS Hairstyling NYC",
+    "location": {
+      "address": "780 Broadway, New York, NY 10003",
+      "area": "NoHo, near Astor Place"
+    },
+    "contacts": {
+      "phone": "(212) 533-3344",
+      "WhatsApp":"+12125333344",
+      "email": "wshairstyling@gmail.com",
+      "booking": "https://www.vagaro.com/wshairstyling"
+    },
+    "hours": {
+      "monday": "10:00 AM – 7:00 PM",
+      "tuesday": "10:00 AM – 7:00 PM",
+      "wednesday": "10:00 AM – 7:00 PM",
+      "thursday": "10:00 AM – 7:00 PM",
+      "friday": "10:00 AM – 7:00 PM",
+      "saturday": "10:00 AM – 7:00 PM",
+      "sunday": "Closed"
+    },
+    "languages": ["English", "Russian", "Georgian"],
+    "services": [
+      {
+        "name": "Women's Haircut & Style",
+        "price_range": "$73.15 – $94.05",
+        "notes": "Air-dry included"
+      },
+      {
+        "name": "Master Stylist Men's Haircut",
+        "price_range": "$62.70 – $75"
+      },
+      {
+        "name": "Pixie Cut",
+        "price_range": "$73.15 – $90"
+      },
+      {
+        "name": "Hair Extensions",
+        "price_range": "Price on request",
+        "types": ["Tape-in", "Keratin bond", "Hand-tied"]
+      },
+      {
+        "name": "Roots Touch Up",
+        "price_range": "$94.05 – $130"
+      },
+      {
+        "name": "Blonding",
+        "price_range": "$125 – $450",
+        "notes": "Highlights, balayage; depends on coverage"
+      },
+      {
+        "name": "Toner/Gloss",
+        "price_range": "$52 – $100"
+      },
+      {
+        "name": "Wash & Blowout",
+        "price_range": "$62.70 – $80"
+      },
+      {
+        "name": "Treatments",
+        "price_range": "Price on request",
+        "types": ["Kérastase", "Deep conditioning", "Smoothing"]
+      }
+    ],
+    "discounts": [
+      {
+        "type": "Student",
+        "value": "20%",
+        "notes": "Eligible services only"
+      }
+    ],
+    "team": [
+      { "name": "Steve", "role": "Founder, Men's Specialist" },
+      { "name": "Ami", "role": "Stylist" },
+      { "name": "Elona", "role": "Stylist" },
+      { "name": "David", "role": "Stylist" },
+      { "name": "Dana", "role": "Stylist" },
+      { "name": "Irina", "role": "Stylist" }
+    ],
+    "products": [
+      "L'Oréal Professionnel",
+      "INOA (ammonia-free)",
+      "Kérastase"
+    ],
+    "notes": [
+      "Student discounts available.",
+      "Positive Yelp reviews for some stylists."
+    ]
+  }
+}

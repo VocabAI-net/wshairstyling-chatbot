@@ -1,0 +1,28 @@
+﻿[WS Hairstyling – AI Chat Assistant Installation Guide]
+
+1. Make sure the server has Python 3.9 or higher installed.
+
+2. Copy all project files (AIchat.py, config.json, requirements.txt, README.md, widget.js) to the server.
+
+3. Install dependencies:
+   pip install -r requirements.txt
+
+4. Edit config.json and put the Gemini API Key in:
+   "GENAI_API_KEY": "YOUR_API_KEY_HERE"
+
+5. Run the chatbot:
+   python AIchat.py
+
+6. If successful, it will run on:
+   http://YOUR_SERVER_IP:7860
+
+7. To make it always run in the background (Linux):
+   - Create a systemd service (see README.md section 5).
+   - Or use screen/tmux.
+
+8. To integrate into the website:
+   - Open widget.js
+   - Update the URL to your server (example: http://chat.wshairstyling.com:7860)
+   - Add the widget.js script tag inside Gatsby site (e.g., in layout or footer).
+
+Done ✅
